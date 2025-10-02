@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  
+}
+
+header {
+  
+  background: #01204c;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+ color: black;
+  background-image: url("../img/wuaw.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: space-between;  /* mantiene section y aside separados */
+  align-items: flex-start;
+  height: 600px;
+  padding: 20px;
+  gap: 20px; /* separación entre section y aside */
+  
+}
+
+div {
+  display: flex;
+  flex-wrap: wrap;          
+  gap: 20px;               
+  justify-content: center; 
+}
+
+article {
+
+  background: gainsboro;
+  padding: 100px;
+  text-align: center;
+  border-radius: 5px;
+  width: 375px;  
+}
+
+section{
+  text-align: center;
+  margin-left: 100px;
+background-color: rgba(255, 255, 255, 0.7);
+  padding: 200px;
+
+ font-family: Arial, sans-serif;
+  background: #f4f6f9a1;
+
+  text-align: center;
+  align-items: center;
+  display: flex;
+  flex-direction: center;
+  gap: 20px;
+
+
+}
+
+
+article img {
+  width: 375px;
+  height: auto;
+  border-radius: 10px;
+}
+
+article img:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease-in-out;
+}
+
+article h3:hover {
+  margin-top: 10px;
+  font-size: 24px;
+  color: #c7b54d;
+  transition: 0.3s ease-in-out;
+}
+
+footer {
+  background: #01204c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
